@@ -13,18 +13,22 @@ The workshop is scheduled for:
 - Thursday: Land Deformation with InSAR (prerequisites: familiarity with any computer language)  
 
 ## Pre-workshop Resources  
-### Remote Sensing Resources (for Monday)  
-- [Session resources](https://duq.app.box.com/s/ba44j23gemhrqo9e50ta2p4qje4w8cit)  
+### QGIS (open GIS software)  
+- [Download](https://qgis.org/en/site/forusers/download.html)  
 
-### R/RStudio (for Tuesday)  
+### R/RStudio  
 - [Installation video](https://youtu.be/8dL-y_1p3Kw)  
 - [R software](https://cran.r-project.org/mirrors.html)  
 - [RStudio](https://www.rstudio.com/products/rstudio/download/#download)  
 
-### Google Earth Engine (for Wednesday)  
+### Google Earth Engine  
 It is recommended that you request Google Earth Engine access prior to the training:
 - [Request access](https://earthengine.google.com/signup/) (you may need to set up a Google account prior to this step)  
 - [Code editor](https://code.earthengine.google.com/)  
+
+## Workshop Links  
+### Remote Sensing Resources (for Monday)  
+- [Session resources](https://duq.app.box.com/s/ba44j23gemhrqo9e50ta2p4qje4w8cit)  
 
 Please view materials indexed on the right.  
 
