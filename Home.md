@@ -27,7 +27,7 @@ It is recommended that you request Google Earth Engine access prior to the train
 - [Code editor](https://code.earthengine.google.com/)  
 
 ## Workshop Links  
-### Remote Sensing Resources (for Monday)  
+### Resources Folder  
 - [Session resources](https://duq.app.box.com/s/ba44j23gemhrqo9e50ta2p4qje4w8cit)  
 
 Please view materials indexed on the right.  
